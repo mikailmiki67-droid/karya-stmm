@@ -1,0 +1,133 @@
+/* ==========================================================
+   Gaya khusus layar Cari Karya (Galeri Karya STMM)
+   Menggunakan design token dari css/tokens.css
+   ========================================================== */
+
+/* Kotak Input Pencarian */
+.cari-kotak {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--warna-latar-lembut);
+  border: 1.5px solid #CFE3F1;
+  border-radius: var(--sudut-sedang);
+  padding: 0 var(--jarak-3);
+  height: 48px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.cari-kotak:focus-within {
+  border-color: var(--warna-utama);
+  box-shadow: 0 0 0 3px rgba(1, 121, 187, 0.15);
+  background: var(--warna-putih);
+}
+
+.cari-kotak__ikon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--warna-utama);
+  flex-shrink: 0;
+}
+
+.cari-kotak__input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: var(--teks-isi);
+  color: var(--warna-teks);
+  outline: none;
+}
+
+.cari-kotak__input::placeholder {
+  color: var(--warna-redup);
+}
+
+/* Chip Garis Filter */
+.deret-chip--cari .chip {
+  height: 34px;
+  padding: 0 14px;
+  border: 1px solid #CFE3F1;
+  background: var(--warna-putih);
+  color: var(--warna-tua);
+  font-size: var(--teks-ket);
+  border-radius: var(--sudut-pil);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.deret-chip--cari .chip[aria-pressed="true"] {
+  background: var(--warna-utama);
+  color: var(--warna-putih);
+  border-color: var(--warna-utama);
+}
+
+/* Daftar Baris Hasil Pencarian */
+.daftar-baris {
+  display: flex;
+  flex-direction: column;
+}
+
+.item-baris {
+  display: flex;
+  align-items: center;
+  gap: var(--jarak-3);
+  padding: var(--jarak-3) 0;
+  border-bottom: 1px solid var(--warna-garis);
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.15s ease;
+}
+
+.item-baris:hover {
+  opacity: 0.85;
+}
+
+.item-baris:last-child {
+  border-bottom: none;
+}
+
+.item-baris__thumb {
+  width: 80px;
+  height: 56px;
+  border-radius: var(--sudut-sedang);
+  background: var(--kat-bg, var(--warna-latar));
+  color: var(--kat-fg, var(--warna-tua));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.item-baris__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.item-baris__info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.item-baris__judul {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--warna-teks);
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.item-baris__sub {
+  font-size: var(--teks-ket);
+  color: var(--warna-redup);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

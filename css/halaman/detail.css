@@ -1,0 +1,213 @@
+/* ==========================================================
+   Gaya khusus layar Detail Karya (Galeri Karya STMM)
+   Menggunakan design token dari css/tokens.css
+   ========================================================== */
+
+/* ---------- Area Media / Pemutar Video ---------- */
+.pemutar-wadah {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--warna-pemutar);
+  border-radius: var(--sudut-besar);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--warna-putih);
+}
+
+.pemutar-wadah iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.pemutar-wadah__poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+
+.pemutar-wadah__putar {
+  position: relative;
+  z-index: 2;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--sudut-pil);
+  background: var(--warna-putih);
+  color: var(--warna-tua);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+}
+
+.pemutar-wadah:hover .pemutar-wadah__putar {
+  transform: scale(1.06);
+}
+
+.pemutar-wadah__keterangan {
+  position: absolute;
+  left: var(--jarak-4);
+  bottom: var(--jarak-3);
+  z-index: 2;
+  font-size: var(--teks-ket);
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0;
+  font-weight: 500;
+}
+
+/* ---------- Tag & Judul Karya ---------- */
+.detail-kepala {
+  display: flex;
+  flex-direction: column;
+  gap: var(--jarak-2);
+}
+
+.detail-tag {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--jarak-2);
+}
+
+.chip--genre {
+  background: #F1F5F9;
+  color: #475569;
+}
+
+.detail-judul {
+  font-size: var(--teks-layar);
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--warna-teks);
+  margin: 0;
+}
+
+/* ---------- Kartu Kreator ---------- */
+.kartu-kreator {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--jarak-3) var(--jarak-4);
+  background: var(--warna-latar-lembut);
+  border-radius: var(--sudut-sedang);
+  gap: var(--jarak-3);
+}
+
+.kartu-kreator__profil {
+  display: flex;
+  align-items: center;
+  gap: var(--jarak-3);
+  min-width: 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.kartu-kreator__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--sudut-pil);
+  background: var(--warna-utama);
+  color: var(--warna-putih);
+  font-weight: 800;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.kartu-kreator__teks {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 2px;
+}
+
+.kartu-kreator__nama {
+  font-size: var(--teks-isi);
+  font-weight: 700;
+  color: var(--warna-teks);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.kartu-kreator__sub {
+  font-size: var(--teks-ket);
+  color: var(--warna-redup);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.kartu-kreator__tautan {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--warna-utama);
+  text-decoration: none;
+  flex-shrink: 0;
+  padding: var(--jarak-1) var(--jarak-2);
+}
+
+.kartu-kreator__tautan:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Sinopsis ---------- */
+.detail-sinopsis {
+  font-size: var(--teks-isi);
+  line-height: 1.6;
+  color: var(--warna-teks-isi);
+  margin: 0;
+}
+
+/* ---------- Kotak Metadata (3 Kolom) ---------- */
+.metadata-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.6fr;
+  gap: var(--jarak-2);
+}
+
+.metadata-kotak {
+  border: 1px solid var(--warna-garis);
+  border-radius: var(--sudut-sedang);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: var(--warna-putih);
+}
+
+.metadata-kotak__label {
+  font-size: 11px;
+  color: var(--warna-redup);
+  font-weight: 600;
+}
+
+.metadata-kotak__nilai {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--warna-teks);
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ---------- Baris Tombol Aksi ---------- */
+.baris-aksi {
+  display: flex;
+  gap: var(--jarak-2);
+  align-items: center;
+}
+
+.baris-aksi .tombol {
+  flex: 1;
+}

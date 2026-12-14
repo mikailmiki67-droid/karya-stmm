@@ -1,0 +1,88 @@
+/* ==========================================================
+   Gaya khusus layar Tentang (Galeri Karya STMM)
+   Menggunakan design token dari css/tokens.css
+   ========================================================== */
+
+/* Kartu Hero Logo STMM */
+.tentang-hero {
+  background: var(--warna-latar-lembut);
+  border-radius: var(--sudut-besar);
+  padding: 32px var(--jarak-4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--jarak-2);
+}
+
+.tentang-hero__logo {
+  width: 140px;
+  height: auto;
+  margin-bottom: var(--jarak-2);
+  object-fit: contain;
+}
+
+.tentang-hero__judul {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--warna-tua);
+  margin: 0;
+  line-height: 1.2;
+}
+
+.tentang-hero__sub {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--warna-teks-isi);
+  margin: 0;
+  max-width: 320px;
+}
+
+/* Grup Menu Bergaris */
+.menu-grup {
+  display: flex;
+  flex-direction: column;
+  background: var(--warna-putih);
+  border: 1px solid var(--warna-garis);
+  border-radius: var(--sudut-sedang);
+  overflow: hidden;
+}
+
+.menu-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px var(--jarak-4);
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--warna-garis);
+  font-family: inherit;
+  font-size: var(--teks-isi);
+  font-weight: 700;
+  color: var(--warna-teks);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-item:hover {
+  background-color: var(--warna-latar-lembut);
+}
+
+.menu-item svg {
+  color: var(--warna-redup);
+  flex-shrink: 0;
+}
+
+/* Catatan Kaki Versi */
+.tentang-footer {
+  text-align: center;
+  font-size: var(--teks-ket);
+  color: var(--warna-redup);
+  margin: var(--jarak-2) 0 0;
+}
